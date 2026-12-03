@@ -1,3 +1,11 @@
+// news-image-20261203: "The World in One Day, Thursday 3 December 2026".
+// A 1024x1024 PNG front page drawn by draw_news.py: 44 verified stories
+// from 3 December 2026, set around a world map with 11 numbered pins
+// marking the day's headline locations. This entrypoint copies the
+// finished entry.png beside it to the output directory; it does not
+// redraw anything. Gate limits: PNG or JPEG, at most 1 MiB, at most
+// 1024x1024 pixels.
+//
 // A working news-image-daily entry (Node 22, standard library only): its image is the entry.png beside this file, and
 // the program copies it to /output/entry.png. A starting point, not a winner: replace the image. The gate takes a
 // whole PNG or JPEG of at most 1 MiB and 1024 by 1024 pixels, and the judge sees exactly the bytes copied.
